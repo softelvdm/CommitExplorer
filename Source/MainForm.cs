@@ -240,7 +240,7 @@ namespace CommitExplorer {
             return tab;
         }
 
-        // Goes back to the tab that was open before, such as the one a submodule was opened from; the control would select the first one.
+        // Goes back to the tab that was open before, such as the one a submodule was opened from. The control would select the first one.
         internal void Close(TabClass tab) {
             visited.Remove(tab);
             bool current = tab == repositories.SelectedTab;

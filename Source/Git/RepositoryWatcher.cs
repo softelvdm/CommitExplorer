@@ -41,7 +41,7 @@ namespace CommitExplorer.Git {
                 Watch(gitFolder);
         }
 
-        // Whether it still gets every change; a folder that was deleted or a network that is gone ends that.
+        // Whether it still gets every change. A folder that was deleted or a network that is gone ends that.
         internal bool IsWorking { get; private set; } = true;
 
         private static string WithSeparator(string folder) => folder.TrimEnd('\\') + "\\";

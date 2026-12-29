@@ -7,7 +7,7 @@ using System.Windows.Forms;
 namespace CommitExplorer.Controls {
 
     // Adds two properties to the Properties window: FlatLook of a tool strip or status strip, and Icon of their items. The icons
-    // have the color of the mode and the size for the monitor; Windows Forms scales neither them nor the font and the arrows of a strip.
+    // have the color of the mode and the size for the monitor. Windows Forms scales neither them nor the font and the arrows of a strip.
     [DesignerCategory("Code")]
     [ProvideProperty("FlatLook", typeof(ToolStrip))]
     [ProvideProperty("Icon", typeof(ToolStripItem))]

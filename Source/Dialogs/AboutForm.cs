@@ -44,7 +44,7 @@ namespace CommitExplorer.Dialogs {
             }
         }
 
-        // Opens a page in the browser; an automated test can note its address instead.
+        // Opens a page in the browser. An automated test can note its address instead.
         internal static Action<string> Browse { get; set; } = address => Process.Start(new ProcessStartInfo(address) { UseShellExecute = true })?.Dispose();
 
         internal SftTree List => controls;

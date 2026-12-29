@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace CommitExplorer.Git {
 
-    // A line in one half of a row, from one lane to another; the color is that of the lane it belongs to.
+    // A line in one half of a row, from one lane to another. The color is that of the lane it belongs to.
     internal readonly record struct GraphLine(int From, int To, int Color);
 
     internal sealed class GraphRow {

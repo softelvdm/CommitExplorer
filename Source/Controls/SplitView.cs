@@ -7,7 +7,7 @@ namespace CommitExplorer.Controls {
 
     // A SplitContainer whose divider moves with the mouse, not only when the button is released, and shows the focus in the accent
     // color. The fixed panel has the same size on every monitor. The cursor is the one of Windows, which has the user's size and
-    // color; that of SplitContainer exists only in 32 x 32 pixels.
+    // color. SplitContainer's own cursors exist only in 32 x 32 pixels.
     [DesignerCategory("Code")]
     internal class SplitView : SplitContainer {
 

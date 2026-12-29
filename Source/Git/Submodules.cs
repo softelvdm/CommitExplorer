@@ -63,7 +63,7 @@ namespace CommitExplorer.Git {
                 return new List<Submodule>();
             // the file may still name submodules that aren't there any more
             GitResult entries = await git.RunAsync(new[] { "--literal-pathspecs", "ls-files", "--stage", "-z", "--" }.Concat(named), null, null, cancel).ConfigureAwait(false);
-            // each one is like "160000 <hash> 0<tab>path"; a conflict has several for the same path
+            // each one is like "160000 <hash> 0<tab>path", and a conflict has several for the same path
             var used = Records(entries).Where(r => r.StartsWith("160000 ", StringComparison.Ordinal)).Select(r => (Path: r.Substring(r.IndexOf('\t') + 1), Hash: r.Split(' ')[1])).DistinctBy(e => e.Path).OrderBy(e => e.Path, StringComparer.CurrentCultureIgnoreCase);
             List<Submodule>[] all = await Task.WhenAll(used.Select(e => LoadSubmoduleAsync(git.Folder, above, e.Path, e.Hash, depth, cancel))).ConfigureAwait(false);
             return all.SelectMany(s => s).ToList();

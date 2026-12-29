@@ -98,7 +98,7 @@ namespace CommitExplorer.Git {
     internal sealed class WorkingFile {
         internal string Path { get; init; }
         internal string OldPath { get; init; }
-        // the letters of git status; '.' stands for unchanged
+        // the letters of git status, with '.' for unchanged
         internal char IndexStatus { get; init; } = '.';
         internal char FolderStatus { get; init; } = '.';
         internal bool IsUntracked { get; init; }

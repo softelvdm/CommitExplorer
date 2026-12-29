@@ -37,7 +37,7 @@ Seven products work together in it:
 </picture>
 
 - Stage and unstage files or single changes in a file with check boxes
-- Discard files, changes or selected lines; files go to the Recycle Bin first
+- Discard files, changes or selected lines (files go to the Recycle Bin first)
 - Differences in one column or side by side
 - Commit, and amend the last commit
 - Stash changes, and apply or delete stashes
@@ -87,7 +87,7 @@ Before anything that is hard to take back, the program says what will happen, ho
 | F5 | Read the repository again |
 | Space | Stage or unstage the selected files or change |
 | Ctrl+Enter | Commit, from the commit message |
-| Delete | Discard the selected files or lines; delete the selected branch, tag or stash |
+| Delete | Discard the selected files or lines, or delete the selected branch, tag or stash |
 | F2 | Rename the selected branch |
 
 ## Building Commit Explorer
@@ -97,7 +97,7 @@ You need:
 - 64-bit Windows 10 or later
 - Visual Studio 2026, or the .NET 10 SDK
 - [Git for Windows](https://git-scm.com/download/win) 2.38 or later. The program runs the installed `git.exe`, so your credentials, hooks and settings work as on the command line
-- The seven products in the table above. The free trials from the product pages work; they run for 30 days
+- The seven products in the table above. The free trials from the product pages work and run for 30 days
 
 Then:
 
@@ -115,7 +115,7 @@ All windows and pages are forms and user controls of Visual Studio's Windows For
 | `Source/Views` | The pages: history, branches, changes, differences, statistics |
 | `Source/Controls` | Parts that draw into the cells of the tree, the colors of light and dark mode, and small helpers |
 | `Source/Dialogs` | Cloning, entering a name, the task dialogs and the About box |
-| `Source/Git` | Runs `git.exe`, reads what it says and calculates the lanes of the graph; it has no user interface |
+| `Source/Git` | Runs `git.exe`, reads what it says and calculates the lanes of the graph. It has no user interface |
 
 Some places to start:
 

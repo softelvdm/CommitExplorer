@@ -217,7 +217,7 @@ namespace CommitExplorer.Views {
         internal string CurrentName => State.HeadBranch ?? "HEAD";
         internal static string Short(string hash) => hash.Substring(0, Math.Min(8, hash.Length));
         internal static string Count(int number, string noun) => number == 1 ? "1 " + noun : number.ToString("N0") + " " + noun + "s";
-        // files Git knows that differ from the last commit; most commands refuse to run over them
+        // files Git knows that differ from the last commit (most commands refuse to run over them)
         private bool HasTrackedChanges => Working.Files.Any(f => !f.IsUntracked);
 
         internal static string Escape(string text) => text.Replace("&", "&&");

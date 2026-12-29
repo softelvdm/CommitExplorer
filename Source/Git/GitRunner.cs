@@ -32,7 +32,7 @@ namespace CommitExplorer.Git {
             "-c", "color.ui=false", "-c", "core.quotePath=false", "-c", "log.showSignature=false", "-c", "core.pager=cat",
             "-c", "diff.noprefix=false", "-c", "diff.mnemonicPrefix=false", "-c", "diff.external=", "-c", "advice.detachedHead=false", "-c", "advice.pushUpdateRejected=false",
         };
-        // Set while Git runs a hook; they would send every command to that repository.
+        // Set while Git runs a hook. They would send every command to that repository.
         private static readonly string[] inheritedVariables = { "GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_PREFIX", "GIT_OBJECT_DIRECTORY", "GIT_COMMON_DIR", "GIT_NAMESPACE" };
 
         internal static string Executable { get; } = FindExecutable();
@@ -84,7 +84,7 @@ namespace CommitExplorer.Git {
                 start.ArgumentList.Add(argument);
             foreach (string variable in inheritedVariables)
                 start.Environment.Remove(variable);
-            // without a console there is nobody to answer a prompt; the credential manager shows its own window
+            // without a console there is nobody to answer a prompt, and the credential manager shows its own window
             start.Environment["GIT_TERMINAL_PROMPT"] = "0";
             start.Environment["GIT_EDITOR"] = "true";
             start.Environment["GIT_MERGE_AUTOEDIT"] = "no";
@@ -111,7 +111,7 @@ namespace CommitExplorer.Git {
                     await process.StandardInput.BaseStream.WriteAsync(input).ConfigureAwait(false);
                 process.StandardInput.Close();
             } catch (IOException) {
-                // Git ended without reading all of its input; its exit code and message say why
+                // Git ended without reading all of its input. Its exit code and message say why
             }
         }
 

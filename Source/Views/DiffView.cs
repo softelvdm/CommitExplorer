@@ -24,7 +24,7 @@ namespace CommitExplorer.Views {
             internal DiffHunk Hunk { get; init; }
         }
 
-        // what the item of a line stands for; both are the same line where nothing changed
+        // what the item of a line stands for (both are the same line where nothing changed)
         private sealed class LineRow {
             internal DiffSection Section { get; init; }
             internal DiffLine Old { get; init; }
@@ -81,7 +81,7 @@ namespace CommitExplorer.Views {
 
         private void Show(string path, IReadOnlyList<DiffSection> shown, string message) {
             bool sameFile = path == title.Text && path.Length > 0;
-            // the program reads the changes again whenever its window becomes active; the selection stays then
+            // the program reads the changes again whenever its window becomes active, and the selection stays then
             if (sameFile && message == note && shown.Count == sections.Count && shown.Zip(sections).All(s => s.First.IsSameAs(s.Second)))
                 return;
             ItemClass top = Tree.TopItem;

@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace CommitExplorer.Git {
 
-    // What a repository holds; its submodules are in Submodules.cs and the commands that change it in RepositoryActions.cs.
+    // What a repository holds. Its submodules are in Submodules.cs and the commands that change it in RepositoryActions.cs.
     internal sealed partial class Repository {
 
         internal const int MostCommits = 100000;
@@ -171,7 +171,7 @@ namespace CommitExplorer.Git {
             return new Stash { Hash = fields[0].TrimStart('\n'), Index = index, Date = ReadDate(fields[1]), Description = fields[2] };
         }
 
-        // Looks at the whole message; the loaded commits hold only its first line.
+        // Looks at the whole message. The loaded commits hold only its first line.
         internal async Task<HashSet<string>> SearchMessagesAsync(string text, CancellationToken cancel) {
             GitResult log = await ReadAsync(cancel, "log", "--branches", "--remotes", "--tags", "HEAD", "--regexp-ignore-case", "--fixed-strings", "--encoding=UTF-8", "--grep=" + text, "--format=%H", "--").ConfigureAwait(false);
             return Lines(log.Text).ToHashSet();
