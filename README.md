@@ -19,6 +19,14 @@ Seven products work together in it:
 | [SftDirectory/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftDirectory%20NET%203%200?ProductId=3144) | The dialogs that choose the folder of a repository |
 | [SftStyle/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftStyle%20NET%203%200?ProductId=3142) | Dark mode and high contrast for the whole application, and the message and task dialogs |
 
+## Download
+
+The finished program is on the [Releases page](https://github.com/softelvdm/CommitExplorer/releases/latest) as a ZIP file, signed by Softel vdm. Extract it into a folder and start `CommitExplorer.exe`. It needs no license or trial of the controls and doesn't expire. The computer needs:
+
+- 64-bit Windows 10 or later
+- The [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64)
+- [Git for Windows](https://git-scm.com/download/win) 2.38 or later
+
 ## Features
 
 ### History
